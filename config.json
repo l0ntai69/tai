@@ -1,0 +1,7 @@
+{
+  "webview_url": "https://shaunaburbary.com/",
+  "app_name": "LightWebView",
+  "enable_pull_refresh": true,
+  "enable_file_upload": true,
+  "show_progress_bar": true
+}
